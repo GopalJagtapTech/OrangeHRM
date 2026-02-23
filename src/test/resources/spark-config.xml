@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<extentreports>
+    <configuration>
+        <theme>standard</theme>
+        <documentTitle>OrangeHRM Automation Report</documentTitle>
+        <reportName>OrangeHRM Cucumber Execution Report</reportName>
+        <timelineEnabled>true</timelineEnabled>
+        <thumbnailForBase64>true</thumbnailForBase64>
+    </configuration>
+</extentreports>

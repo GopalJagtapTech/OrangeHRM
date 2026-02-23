@@ -1,0 +1,13 @@
+# IntelliJ
+.idea/
+*.iml
+
+# Test Results
+Test Results/
+target/
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
